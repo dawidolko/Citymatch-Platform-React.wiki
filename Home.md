@@ -1,5 +1,7 @@
 # Citymatch
 
+![Citymatch: a picture of the project above a band with its logo, its name and citymatch.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Citymatch-Platform-React/images/banner.jpg)
+
 Citymatch helps decide where to live. You set what matters to you (pay, flat prices, clean air, a young population, climate, size, jobs, commute) and it ranks cities by how well they fit. Polish cities use data from Statistics Poland (GUS BDL), the National Bank of Poland (NBP) housing prices and GIOŚ air quality; European cities come from Eurostat's Urban Audit, so Polish and European cities can be compared on one scale.
 
 There is no backend and no tracking. The site is prerendered with React Router 7 and served by GitHub Pages; the ranking runs in the browser, and a monthly workflow refreshes the data.
@@ -18,6 +20,10 @@ There is no backend and no tracking. The site is prerendered with React Router 7
 - Polish at `/`, English at `/en/`, with `hreflang` pairs
 - Sources that are not connected are hidden or labelled; a stale snapshot is labelled stale
 - Light and dark themes, accessibility panel, axe tests
+
+![Home, desktop](https://raw.githubusercontent.com/dawidolko/Citymatch-Platform-React/main/docs/screenshots/home-desktop-light.png)
+
+![City card](https://raw.githubusercontent.com/dawidolko/Citymatch-Platform-React/main/docs/screenshots/city-desktop-light.png)
 
 ## Tech stack
 

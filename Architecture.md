@@ -29,6 +29,10 @@ tests/               unit/ (Vitest) and Playwright specs (crawl, theme, flows, a
 
 Prerendered in `react-router.config.ts`: `/`, `/cities`, `/compare`, `/square-metres`, `/data`, `/support`, `/accessibility`, their `/en/...` versions, `/404`, and `/city/<slug>` plus `/en/city/<slug>` for every city in `data/cities.json`.
 
+![Compare](https://raw.githubusercontent.com/dawidolko/Citymatch-Platform-React/main/docs/screenshots/compare-desktop-light.png)
+
+![Pay to square metres](https://raw.githubusercontent.com/dawidolko/Citymatch-Platform-React/main/docs/screenshots/square-metres-desktop-light.png)
+
 ## Data flow
 
 ```mermaid
